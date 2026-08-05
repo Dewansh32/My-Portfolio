@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dewansh Garg — Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Dewansh Garg — Computer Science Student, Backend Developer, and Software Engineer. Experienced in Node.js, Express.js, Flask, Python, and cloud technologies.">
+    <meta property="og:title" content="Dewansh Garg — Software Engineer Portfolio">
+    <meta property="og:description" content="Computer Science Student | Backend Developer | Software Engineer">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">DG</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">DG</div>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#certifications">Certifications</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-content">
+                <div class="hero-badge">Hello, I'm</div>
+                <h1 class="hero-name">Dewansh Garg</h1>
+                <div class="hero-designation">Computer Science Student • Backend Developer • Software Engineer</div>
+                <div class="hero-description">Detail-oriented Computer Science student with a strong foundation in C++ and backend web development. Experienced in building scalable full-stack applications using Node.js, Express.js and Flask while working with modern databases and cloud technologies. Passionate about software engineering, problem solving and developing efficient systems that create real-world impact.</div>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary magnetic-btn">Learn More About Me</a>
+                    <a href="#contact" class="btn btn-secondary magnetic-btn">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/Dewansh32" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/dewansh-garg" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="mailto:dewanshgarg32@gmail.com" aria-label="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">Get To Know</div>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal">
+                    <img class="about-image" src="profile.jpg" alt="Dewansh Garg">
+                </div>
+                <div class="about-text reveal">
+                    <p>I am currently pursuing a Bachelor of Engineering in Computer Science and Business Systems at Thapar Institute of Engineering and Technology, maintaining a CGPA of 8.42. My academic journey has given me a strong foundation in computer science fundamentals, data structures, algorithms, and software engineering principles.</p>
+                    <p>My interests lie at the intersection of Backend Development, Software Engineering, Computer Vision, and Cloud Computing. I enjoy designing scalable applications, exploring new technologies, and solving challenging engineering problems that create real-world impact.</p>
+                    <p>I have hands-on experience developing backend applications using Node.js, Express.js, and Flask, while working with databases like MySQL and MongoDB. I believe in writing clean, maintainable code and building systems that are both performant and scalable.</p>
+                    
+                    <div class="about-cards">
+                        <div class="glass-card reveal">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                            </div>
+                            <h3 class="card-title">Mission</h3>
+                            <p class="card-text">To build scalable software that solves real-world problems using clean architecture and modern engineering principles.</p>
+                        </div>
+                        <div class="glass-card reveal">
+                            <div class="card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+                            </div>
+                            <h3 class="card-title">Vision</h3>
+                            <p class="card-text">To become a highly skilled Software Engineer building impactful products used by millions of people worldwide.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-nav-buttons reveal">
+                        <a href="#education" class="btn btn-outline">Education</a>
+                        <a href="#projects" class="btn btn-outline">Projects</a>
+                        <a href="#skills" class="btn btn-outline">Skills</a>
+                        <a href="#certifications" class="btn btn-outline">Certifications</a>
+                        <a href="#contact" class="btn btn-outline">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">My Academic Journey</div>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="education-timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3 class="education-degree">Bachelor of Engineering</h3>
+                            <span class="education-duration">Aug 2023 — Jul 2027</span>
+                        </div>
+                        <div class="education-institution">Thapar Institute of Engineering and Technology</div>
+                        <div class="education-field">Computer Science and Business Systems</div>
+                        <div class="education-grade">
+                            <span class="grade-label">CGPA</span>
+                            <span class="grade-value">8.42</span>
+                        </div>
+                        <div class="education-highlights">
+                            <span class="highlight-tag">Computer Science Fundamentals</span>
+                            <span class="highlight-tag">Backend Development</span>
+                            <span class="highlight-tag">Software Engineering</span>
+                            <span class="highlight-tag">Data Structures & Algorithms</span>
+                            <span class="highlight-tag">Cloud Computing</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3 class="education-degree">Class XII</h3>
+                            <span class="education-duration">2023</span>
+                        </div>
+                        <div class="education-institution">Spring Valley Public School</div>
+                        <div class="education-field">CBSE</div>
+                        <div class="education-grade">
+                            <span class="grade-label">Percentage</span>
+                            <span class="grade-value">93.8%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3 class="education-degree">Class X</h3>
+                            <span class="education-duration">2021</span>
+                        </div>
+                        <div class="education-institution">Sacred Heart Convent School</div>
+                        <div class="education-field">CBSE</div>
+                        <div class="education-grade">
+                            <span class="grade-label">Percentage</span>
+                            <span class="grade-value">92.6%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">What I've Built</div>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="project-type">Full Stack AI Application</div>
+                    <h3 class="project-title">Smart Face Recognition Attendance System</h3>
+                    <p class="project-description">Developed an intelligent attendance system capable of identifying multiple students from classroom images using RetinaFace and InsightFace. Built a Flask backend with SQLAlchemy to manage attendance records and export reports in Excel and PDF formats. Integrated ONNX Runtime for efficient inference and optimized recognition performance.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">RetinaFace</span>
+                        <span class="tech-tag">InsightFace</span>
+                        <span class="tech-tag">SQLAlchemy</span>
+                        <span class="tech-tag">ONNX Runtime</span>
+                        <span class="tech-tag">Pandas</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="project-type">Web Application</div>
+                    <h3 class="project-title">CERHA</h3>
+                    <div class="project-label">Campus E-Rickshaw Riding & Hailing Application</div>
+                    <p class="project-description">Developed a web application for booking campus e-rickshaws using predefined pickup locations. Contributed to responsive frontend development and collaborated in a modular development environment.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="project-type">Web Application</div>
+                    <h3 class="project-title">Airport Management System</h3>
+                    <p class="project-description">Built a complete airport management web application allowing passengers to book and cancel flights while enabling administrators to securely manage flight records.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">My Expertise</div>
+                <h2 class="section-title">Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Programming Languages</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-info">
+                                <span class="skill-name">C</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="92">
+                            <div class="skill-info">
+                                <span class="skill-name">C++</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="95">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="92">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="92"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Backend Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="92">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Express.js</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-info">
+                                <span class="skill-name">Flask</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Databases</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="82">
+                            <div class="skill-info">
+                                <span class="skill-name">SQLAlchemy</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="82"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Computer Vision</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-info">
+                                <span class="skill-name">OpenCV</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="82">
+                            <div class="skill-info">
+                                <span class="skill-name">RetinaFace</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="85">
+                            <div class="skill-info">
+                                <span class="skill-name">InsightFace</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="80">
+                            <div class="skill-info">
+                                <span class="skill-name">ONNX Runtime</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Tools & Cloud</h3>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percent="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Git</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="92">
+                            <div class="skill-info">
+                                <span class="skill-name">GitHub</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="80">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS Cloud</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percent="88">
+                            <div class="skill-info">
+                                <span class="skill-name">Postman</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" style="width: 0%" data-percent="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="skill-category glass-card reveal">
+                    <h3 class="skill-category-title">Core Computer Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag-item">Operating Systems</span>
+                        <span class="skill-tag-item">OOP</span>
+                        <span class="skill-tag-item">DBMS</span>
+                        <span class="skill-tag-item">Software Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">Achievements</div>
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            <div class="cert-grid">
+                <!-- Certification 1 -->
+                <div class="cert-card glass-card reveal" data-tilt>
+                    <div class="cert-image-wrapper">
+                        <img class="cert-image" src="Certificates/aws_cloud_foundations.png" alt="AWS Cloud Foundations" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <div class="cert-title">AWS Academy Graduate</div>
+                        <h3 class="cert-name">Cloud Foundations</h3>
+                        <div class="cert-provider">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                            Amazon Web Services
+                        </div>
+                        <div class="cert-duration">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            20 Hours
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="cert-card glass-card reveal" data-tilt>
+                    <div class="cert-image-wrapper">
+                        <img class="cert-image" src="Certificates/aws_cloud_developing.png" alt="AWS Cloud Developing" loading="lazy">
+                    </div>
+                    <div class="cert-info">
+                        <div class="cert-title">AWS Academy Graduate</div>
+                        <h3 class="cert-name">Cloud Developing</h3>
+                        <div class="cert-provider">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                            Amazon Web Services
+                        </div>
+                        <div class="cert-duration">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            40 Hours
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <div class="section-subtitle">Reach Out</div>
+                <h2 class="section-title">Let's Build Something Great Together</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper glass-card reveal">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary magnetic-btn">
+                            Send Message
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info reveal">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Email</span>
+                            <a href="mailto:dewanshgarg32@gmail.com" class="contact-item-value">dewanshgarg32@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Phone</span>
+                            <a href="tel:+918837654726" class="contact-item-value">+91-8837654726</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">Location</span>
+                            <span class="contact-item-value">Patiala, Punjab, India</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">GitHub</span>
+                            <a href="https://github.com/Dewansh32" target="_blank" rel="noopener noreferrer" class="contact-item-value">github.com/Dewansh32</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </div>
+                        <div class="contact-item-text">
+                            <span class="contact-item-label">LinkedIn</span>
+                            <a href="https://linkedin.com/in/dewansh-garg" target="_blank" rel="noopener noreferrer" class="contact-item-value">linkedin.com/in/dewansh-garg</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-logo">DG</div>
+            <p class="footer-tagline">Building scalable software with clean code, strong fundamentals and continuous learning.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/Dewansh32" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="https://linkedin.com/in/dewansh-garg" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="mailto:dewanshgarg32@gmail.com" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+            <div class="footer-copyright">© 2026 Dewansh Garg. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
